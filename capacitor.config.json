@@ -1,0 +1,11 @@
+{
+  "appId": "com.recharge.app",
+  "appName": "Re:Charge",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#B9A5EF"
+    }
+  }
+}
